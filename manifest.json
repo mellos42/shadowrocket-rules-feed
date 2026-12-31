@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "V2.3.7",
-  "released_at": "2026-12-31T11:52:17.385700+08:00",
-  "review_id": "R-20261231-continuity-fix",
-  "review_digest": "742f364fd10f31fe59fb553978e5dd7f5d140b128ba2bf51144f89f500e09f18",
-  "public_config_sha256": "061d82a82229b663d47be149751f20561560f0ad237cd62b60bb6de9a96881a9",
+  "version": "V2.3.8",
+  "released_at": "2026-12-31T13:38:29.925227+08:00",
+  "review_id": "R-20261231-iphone-apps-direct",
+  "review_digest": "3483610bf74cada76a9d200fac9ba8c8abf8293bbc4e1f60b49ccc25cc253407",
+  "public_config_sha256": "731c2e49c717c1e51c6ee1e49ae4da3fd0f4f1e322fb9e2996a24de0b98a085b",
   "files": {
-    "current.conf": "061d82a82229b663d47be149751f20561560f0ad237cd62b60bb6de9a96881a9",
-    "releases/Codex-v2.3.7.conf": "061d82a82229b663d47be149751f20561560f0ad237cd62b60bb6de9a96881a9"
+    "current.conf": "731c2e49c717c1e51c6ee1e49ae4da3fd0f4f1e322fb9e2996a24de0b98a085b",
+    "releases/Codex-v2.3.8.conf": "731c2e49c717c1e51c6ee1e49ae4da3fd0f4f1e322fb9e2996a24de0b98a085b"
   }
 }
