@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "V2.3.6",
-  "released_at": "2026-10-18T12:59:10.255349+08:00",
-  "review_id": "R-20261017-5b2ac9c1f33a",
-  "review_digest": "41ef72371e8e127081f1901d11e337159138c000becd4787a55ea894dd608685",
-  "public_config_sha256": "3b19c2e433c81c62cc72bb85f6db2b62d4ec29c6ae1c41d27be0e12e264338af",
+  "version": "V2.3.7",
+  "released_at": "2026-12-31T11:52:17.385700+08:00",
+  "review_id": "R-20261231-continuity-fix",
+  "review_digest": "742f364fd10f31fe59fb553978e5dd7f5d140b128ba2bf51144f89f500e09f18",
+  "public_config_sha256": "061d82a82229b663d47be149751f20561560f0ad237cd62b60bb6de9a96881a9",
   "files": {
-    "current.conf": "3b19c2e433c81c62cc72bb85f6db2b62d4ec29c6ae1c41d27be0e12e264338af",
-    "releases/Codex-v2.3.6.conf": "3b19c2e433c81c62cc72bb85f6db2b62d4ec29c6ae1c41d27be0e12e264338af"
+    "current.conf": "061d82a82229b663d47be149751f20561560f0ad237cd62b60bb6de9a96881a9",
+    "releases/Codex-v2.3.7.conf": "061d82a82229b663d47be149751f20561560f0ad237cd62b60bb6de9a96881a9"
   }
 }
